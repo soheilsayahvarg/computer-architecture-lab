@@ -25,10 +25,10 @@ instruction memory, and finally a working CPU you write assembly for.
 | 1 | Lab equipment and IC datasheets | report |
 | 2 | Carry-select adder | pre-report, report, Proteus schematic, result screenshots |
 | 3 | Shift-add multiplier (product register, control signals) | pre-report, Proteus schematic |
-| 4 | IEEE 754 floating point — special values, `inf` and `NaN` | report |
+| 4 | IEEE 754 floating point — special values, `inf` and `NaN` | pre-report, report, Proteus schematic, result screenshots |
 | 5 | Shift register and timing | pre-report, report, Proteus schematic |
-| 6 | Add/subtract unit | report |
-| 7 | EPROM as instruction memory — instruction codes and addressing | pre-report |
+| 6 | Add/subtract unit and ALU | pre-report, report, Proteus schematic, result screenshots |
+| 7 | EPROM as instruction memory — instruction codes and addressing | pre-report, Proteus schematic, EPROM hex |
 | 8 | **Full CPU datapath** — program counter, control unit, register file, RAM read/write | pre-report, Proteus schematic, two assembly programs, EPROM hex |
 | 9 | **Extended CPU** — logic operations, dual program-counter load paths | pre-report, Proteus schematic |
 
@@ -83,3 +83,5 @@ the program-counter load into `LoadPCNew` and `LoadPCLegacy`.
 ```
 
 Proteus autosaves and backup copies were left out; only the final schematics are here.
+Where two versions of a document existed, the more complete one was kept — for session 7
+that means the full write-up rather than the short first draft.
